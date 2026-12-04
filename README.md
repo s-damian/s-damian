@@ -24,14 +24,14 @@
 
 ### 🛠️ Tech Stack
 
-| Backend  | Frontend   | DevOps     | Testing           | AI          | Blockchain |
-|:--------:|:----------:|:----------:|:-----------------:|:-----------:|:----------:|
-| PHP      | Vue.js     | Linux      | End-to-End tests  | AI Agents   | Ethereum   |
-| Laravel  | Nuxt.js    | Ansible    | Functional tests  | OpenAI API  | Solana     |
-| Symfony  | React.js   | Nginx      | Integration tests | Claude API  | Solidity   |
-| Node.js  | Next.js    | MySQL      | Unit tests        | Mistral     | Rust       |
-| Python   | TypeScript | MariaDB    | Performance tests | Claude Code | EVM        |
-| Django   | Tailwind   | PostgreSQL | Security tests    | Chatbots    | SVM        |
+| Backend  | Frontend   | DevOps  | Databases  | AI          | Blockchain |
+|:--------:|:----------:|:-------:|:----------:|:-----------:|:----------:|
+| PHP      | Vue.js     | Linux   | PostgreSQL | AI Agents   | Ethereum   |
+| Laravel  | Nuxt.js    | Debian  | MySQL      | OpenAI API  | Solana     |
+| Symfony  | React.js   | Nginx   | MariaDB    | Claude API  | Solidity   |
+| Node.js  | Next.js    | Apache  | Redis      | Mistral     | Rust       |
+| Python   | TypeScript | Docker  | SQLite     | Automation  | EVM        |
+| Django   | Tailwind   | Ansible | SQL        | Chatbots    | SVM        |
 
 ### 🐘 Open Source PHP Packages
 
