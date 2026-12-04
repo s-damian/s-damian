@@ -24,14 +24,14 @@
 
 ### 🛠️ Tech Stack
 
-| Backend  | Frontend   | DevOps     | Testing           | Solana      | Ethereum        |
-|:--------:|:----------:|:----------:|:-----------------:|:-----------:|:---------------:|
-| PHP      | Vue.js     | Linux      | End-to-End tests  | Rust        | Solidity        |
-| Laravel  | Nuxt.js    | Ansible    | Functional tests  | Anchor      | Hardhat         |
-| Symfony  | React.js   | Nginx      | Integration tests | SVM         | EVM             |
-| Node.js  | Next.js    | MySQL      | Unit tests        | Programs    | Smart Contracts |
-| Python   | TypeScript | MariaDB    | Performance tests | Sol-Web3.js | Ethers.js       |
-| Django   | Tailwind   | PostgreSQL | Security tests    | Coral-xyz   | Wagmi           |
+| Backend  | Frontend   | DevOps     | Testing           | AI          | Blockchain |
+|:--------:|:----------:|:----------:|:-----------------:|:-----------:|:----------:|
+| PHP      | Vue.js     | Linux      | End-to-End tests  | AI Agents   | Ethereum   |
+| Laravel  | Nuxt.js    | Ansible    | Functional tests  | OpenAI API  | Solana     |
+| Symfony  | React.js   | Nginx      | Integration tests | Claude API  | Solidity   |
+| Node.js  | Next.js    | MySQL      | Unit tests        | Mistral     | Rust       |
+| Python   | TypeScript | MariaDB    | Performance tests | Claude Code | EVM        |
+| Django   | Tailwind   | PostgreSQL | Security tests    | Chatbots    | SVM        |
 
 ### 🐘 Open Source PHP Packages
 
