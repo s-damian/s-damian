@@ -29,7 +29,7 @@
 | PHP      | Vue.js     | Debian  | PostgreSQL | AI Agents   | Ethereum   |
 | Laravel  | Nuxt.js    | Ubuntu  | MySQL      | OpenAI API  | Solana     |
 | Symfony  | React.js   | Nginx   | MariaDB    | Claude API  | Solidity   |
-| Node.js  | Next.js    | Apache  | Redis      | Mistral     | Rust       |
+| Node.js  | Next.js    | Apache  | Redis      | Mistral API | Rust       |
 | Python   | TypeScript | Docker  | SQLite     | Automation  | EVM        |
 | Django   | Tailwind   | Ansible | SQL        | Chatbots    | SVM        |
 
