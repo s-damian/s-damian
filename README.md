@@ -26,11 +26,11 @@
 
 | Backend  | Frontend   | DevOps  | Databases  | AI          | Blockchain |
 |:--------:|:----------:|:-------:|:----------:|:-----------:|:----------:|
-| PHP      | Vue.js     | Debian  | PostgreSQL | AI Agents   | Ethereum   |
-| Laravel  | Nuxt.js    | Ubuntu  | MySQL      | Automation  | Solana     |
-| Symfony  | React.js   | Nginx   | MariaDB    | Chatbots    | Solidity   |
-| Node.js  | Next.js    | Apache  | Redis      | Claude API  | Rust       |
-| Python   | TypeScript | Docker  | SQLite     | OpenAI API  | EVM        |
+| PHP      | TypeScript | Debian  | PostgreSQL | AI Agents   | Ethereum   |
+| Laravel  | Vue.js     | Ubuntu  | MySQL      | Automation  | Solana     |
+| Symfony  | Nuxt.js    | Nginx   | MariaDB    | Chatbots    | Solidity   |
+| Node.js  | React.js   | Apache  | Redis      | Claude API  | Rust       |
+| Python   | Next.js    | Docker  | SQLite     | OpenAI API  | EVM        |
 | Django   | Tailwind   | Ansible | SQL        | Mistral API | SVM        |
 
 ### 🐘 Open Source PHP Packages
