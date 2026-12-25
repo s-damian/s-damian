@@ -3,10 +3,10 @@
 </h1>
 
 <p align="center">
-    🐘 PHP & Open Source Developer | Complex legacy systems
+    ✨ Open Source Developer & AI FDE | Complex legacy systems
 </p>
 <p align="center">
-    Specialized in backend architecture, Linux infrastructure, and deployment automation
+    Backend architecture, AI integration, Linux infrastructure, and deployment automation
 </p>
 <p align="center">
     Created a <strong>custom PHP framework</strong> from scratch: [<a href="https://github.com/s-damian/damian-php">Skeleton</a>] [<a href="https://github.com/s-damian/damian-php-fw">Kernel</a>]
@@ -27,11 +27,11 @@
 | Backend  | Frontend   | DevOps  | Databases  | AI          | Blockchain |
 |:--------:|:----------:|:-------:|:----------:|:-----------:|:----------:|
 | PHP      | Vue.js     | Debian  | PostgreSQL | AI Agents   | Ethereum   |
-| Laravel  | Nuxt.js    | Ubuntu  | MySQL      | OpenAI API  | Solana     |
-| Symfony  | React.js   | Nginx   | MariaDB    | Claude API  | Solidity   |
-| Node.js  | Next.js    | Apache  | Redis      | Mistral API | Rust       |
-| Python   | TypeScript | Docker  | SQLite     | Automation  | EVM        |
-| Django   | Tailwind   | Ansible | SQL        | Chatbots    | SVM        |
+| Laravel  | Nuxt.js    | Ubuntu  | MySQL      | Automation  | Solana     |
+| Symfony  | React.js   | Nginx   | MariaDB    | Chatbots    | Solidity   |
+| Node.js  | Next.js    | Apache  | Redis      | Claude API  | Rust       |
+| Python   | TypeScript | Docker  | SQLite     | OpenAI API  | EVM        |
+| Django   | Tailwind   | Ansible | SQL        | Mistral API | SVM        |
 
 ### 🐘 Open Source PHP Packages
 
