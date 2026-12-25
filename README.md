@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-    ✨ Open Source Developer & AI FDE | Complex legacy systems
+    Open Source Developer & AI Forward Deployed Engineer
 </p>
 <p align="center">
     Backend architecture, AI integration, Linux infrastructure, and deployment automation
